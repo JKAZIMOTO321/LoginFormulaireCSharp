@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LoginFormApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b3fced9066d0cfab394fa99ea7ffa8d71d357b6f")]
 [assembly: System.Reflection.AssemblyProductAttribute("LoginFormApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LoginFormApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
